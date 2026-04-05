@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Mercedes-Benz G63 AMG",
+    "price": 85000000,
+    "description": "SUV de luxe allemand avec moteur V8 biturbo de 5.5L, 577 chevaux, intérieur en cuir Nappa, système audio Burmester.",
+    "image": "https://images.unsplash.com/photo-1617654112369-920fb567b0b6?w=800&q=80",
+    "category": "SUV"
+  },
+  {
+    "id": 2,
+    "name": "BMW M8 Competition",
+    "price": 92000000,
+    "description": "Berline sportive haute performance avec moteur V8 biturbo de 4.4L, 625 chevaux, transmission automatique 8 vitesses.",
+    "image": "https://images.unsplash.com/photo-1549924231-f129b911e442?w=800&q=80",
+    "category": "Sport"
+  },
+  {
+    "id": 3,
+    "name": "Audi RS7 Sportback",
+    "price": 78000000,
+    "description": "Gran Turismo luxueux avec moteur V8 biturbo de 4.0L, 590 chevaux, design sportif et élégant.",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+    "category": "GT"
+  },
+  {
+    "id": 4,
+    "name": "Porsche 911 Turbo S",
+    "price": 110000000,
+    "description": "Sportive iconique avec moteur flat-6 biturbo de 3.8L, 650 chevaux, accélération 0-100 km/h en 2.8 secondes.",
+    "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80",
+    "category": "Sport"
+  },
+  {
+    "id": 5,
+    "name": "toyota",
+    "price": 134444777,
+    "category": "SUV",
+    "description": "luxe",
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"
+  }
+]
